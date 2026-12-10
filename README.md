@@ -1,2 +1,0 @@
-# qatar accident prediction
-
